@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a modern, responsive portfolio website built with vanilla HTML, CSS, and JavaScript featuring a glassmorphism design theme. The project showcases a single-page application with a hero section, features grid, workflow steps, and portfolio carousel. It uses Swiper.js for the slider and implements smooth scrolling navigation. The site features a Copilot-inspired dark theme with frosted glass effects, backdrop blur, and animated gradients across a mobile-first responsive design.
+This is a modern, responsive portfolio website built with vanilla HTML, CSS, and JavaScript featuring a luminous neo-glass design theme. The project showcases a complete single-page application with fixed header navigation, hero section with stats, features grid with real images, workflow steps with real images, portfolio carousel with real images, and enhanced footer. It uses Swiper.js for the slider and implements smooth scrolling navigation and interactive glow effects on hover. The site features a professional dark gradient theme with frosted glass panels, backdrop blur, animated radial gradients, and cursor-reactive spotlight effects across a mobile-first responsive design.
 
 ## User Preferences
 
@@ -14,27 +14,32 @@ Preferred communication style: Simple, everyday language.
 
 **Single-Page Application (SPA) Design**
 - The application uses a traditional multi-section SPA layout without a framework
-- Sections include: Hero, Features, and Portfolio (carousel-based)
+- Sections include: Fixed Header with Navigation, Hero with Stats, Features with Images, Steps/Process with Images, Portfolio Carousel with Images, and Enhanced Footer
 - Rationale: Provides smooth user experience without page reloads while maintaining simplicity
 - Pros: Fast loading, simple to maintain, no build process required
 - Cons: Limited scalability for larger applications
 
 **Styling Approach**
-- Glassmorphism design with backdrop-filter: blur() for frosted glass effects
-- Dark gradient background (slate to gray: #0f172a to #334155) with animated radial gradients
-- Semi-transparent panels using rgba() with subtle borders
+- Luminous neo-glass design with backdrop-filter: blur() for frosted glass effects
+- Dark twilight gradient background (#030817 to #101a3a) with animated radial overlays (blue, purple, mint)
+- Semi-transparent glass panels using CSS custom properties with subtle borders
+- Cursor-reactive glow effects on hover using CSS variables and JavaScript mouse tracking
+- Real stock images integrated throughout all sections
 - Uses CSS Grid and Flexbox for responsive layouts
 - Mobile-first responsive design with breakpoints at 768px and 480px
-- Rationale: Modern glassmorphic aesthetic inspired by Copilot creates depth and visual interest
-- Pros: Contemporary design, sophisticated appearance, no CSS framework overhead
+- Rationale: Professional luminous neo-glass aesthetic creates depth, interactivity, and visual interest
+- Pros: Modern design, interactive hover effects, real imagery, no CSS framework overhead
 - Cons: Backdrop blur may impact performance on older devices
 
 **JavaScript Implementation**
 - Vanilla JavaScript with ES6+ features
 - Event-driven architecture using DOMContentLoaded
-- Smooth scroll navigation for CTA button
-- Rationale: Lightweight approach suitable for simple interactivity needs
-- Pros: No framework overhead, fast execution, easy debugging
+- Smooth scroll navigation for all CTA buttons and header navigation links
+- Mouse tracking for glow effect positioning using CSS custom properties
+- Dynamic header background on scroll for improved visibility
+- Mobile menu toggle functionality
+- Rationale: Lightweight approach suitable for interactive features while maintaining simplicity
+- Pros: No framework overhead, fast execution, easy debugging, smooth animations
 - Cons: Would require refactoring for complex state management
 
 ### Component Structure
@@ -48,11 +53,14 @@ Preferred communication style: Simple, everyday language.
 - Cons: External dependency, adds ~50KB to page weight
 
 **Interactive Elements**
-- CTA button with smooth scroll to features section
-- Responsive navigation system ready for expansion
-- Rationale: Progressive enhancement approach starting with core functionality
-- Pros: Works without JavaScript, enhanced with JS available
-- Cons: Limited to basic interactions
+- Fixed header with smooth scroll navigation to all sections
+- Multiple CTA buttons with smooth scroll functionality
+- Cursor-reactive glow effects on all cards and interactive elements
+- Hover animations on images (scale effect) and overlays
+- Mobile-responsive navigation toggle
+- Rationale: Progressive enhancement approach with rich interactive features
+- Pros: Enhanced user experience, visual feedback on interactions, smooth animations
+- Cons: JavaScript required for full interactivity
 
 ### Design Patterns
 
@@ -65,17 +73,20 @@ Preferred communication style: Simple, everyday language.
 - Pros: Simple to understand, easy to modify
 - Cons: Could become difficult to manage at scale
 
-**Visual Design System (Glassmorphism Theme - October 2025)**
-- Dark gradient base with animated radial overlays (blue, purple, cyan accents)
-- Glassmorphic panels: rgba(255, 255, 255, 0.05-0.1) with 20px backdrop blur
-- Subtle 1px borders using rgba(255, 255, 255, 0.1-0.2) for depth
-- Gradient SVG icons with blue-purple-cyan color scheme
-- Tightened letter-spacing (-0.01 to -0.03em) for modern typography
-- Rounded corners (12-30px border-radius) throughout
+**Visual Design System (Luminous Neo-Glass Theme - October 2025)**
+- Dark twilight gradient base (#030817 → #101a3a) with animated radial overlays (electric blue #3b82f6, magenta #c084fc, mint #34d399)
+- Glass panels: rgba(255, 255, 255, 0.05) with 12px backdrop blur and subtle borders
+- Real stock photography integrated across features, process, and portfolio sections
+- Gradient text effects on hero title using linear gradients
+- Cursor-reactive spotlight glow effects on all interactive cards
+- CSS custom properties (CSS variables) for consistent theming
+- Fixed header with glassmorphic background that adapts on scroll
+- Enhanced footer with three-column layout and glassmorphic styling
+- Rounded corners (8-20px border-radius) throughout
 - Smooth transitions (0.3-0.4s cubic-bezier) on all interactive elements
-- Rationale: Glassmorphism creates contemporary, professional look inspired by Copilot
-- Pros: Distinctive modern aesthetic, layered depth, premium feel
-- Cons: Requires modern browser support for backdrop-filter
+- Rationale: Luminous neo-glass creates professional, interactive experience with real imagery
+- Pros: Modern aesthetic, interactive glow effects, real images, premium feel, consistent theming
+- Cons: Requires modern browser support for backdrop-filter and CSS custom properties
 
 ## External Dependencies
 
@@ -95,12 +106,14 @@ Preferred communication style: Simple, everyday language.
 - Pros: Zero network requests, consistent with OS, fast rendering
 - Cons: Less control over exact typography
 
-**Icons/Graphics**
-- Inline SVG icons in HTML
-- CSS-generated patterns (SVG data URIs)
-- Rationale: Eliminates external image requests and ensures scalability
-- Pros: Fully customizable, no HTTP requests, resolution-independent
-- Cons: Increases HTML file size slightly
+**Images and Graphics**
+- Real stock photography from royalty-free sources integrated throughout
+- Inline SVG icons and logos in HTML for header, footer, and UI elements
+- CSS-generated gradient backgrounds for visual effects
+- Images stored in attached_assets/stock_images directory
+- Rationale: Real imagery creates professional appearance while SVG icons ensure scalability
+- Pros: Professional look with real photos, fully customizable icons, scalable graphics
+- Cons: Image files add to page weight, requires optimization for best performance
 
 ### Browser APIs
 
