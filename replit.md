@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a modern, responsive portfolio website built with vanilla HTML, CSS, and JavaScript. The project showcases a single-page application design featuring a hero section, features grid, and portfolio carousel. It uses Swiper.js for interactive slideshow functionality and implements smooth scrolling navigation. The site follows a mobile-first responsive design approach with gradient-based visual aesthetics.
+This is a modern, responsive portfolio website built with vanilla HTML, CSS, and JavaScript featuring a glassmorphism design theme. The project showcases a single-page application with a hero section, features grid, workflow steps, and portfolio carousel. It uses Swiper.js for the slider and implements smooth scrolling navigation. The site features a Copilot-inspired dark theme with frosted glass effects, backdrop blur, and animated gradients across a mobile-first responsive design.
 
 ## User Preferences
 
@@ -20,13 +20,14 @@ Preferred communication style: Simple, everyday language.
 - Cons: Limited scalability for larger applications
 
 **Styling Approach**
-- Pure CSS with custom properties and modern layout techniques
+- Glassmorphism design with backdrop-filter: blur() for frosted glass effects
+- Dark gradient background (slate to gray: #0f172a to #334155) with animated radial gradients
+- Semi-transparent panels using rgba() with subtle borders
 - Uses CSS Grid and Flexbox for responsive layouts
-- Gradient-based design system (purple/blue color scheme)
-- Mobile-first responsive design with breakpoints at 640px, 768px, and 1024px
-- Rationale: Vanilla CSS provides full control and zero dependencies for styling
-- Pros: No CSS framework overhead, complete customization, better performance
-- Cons: Requires more manual responsive design work
+- Mobile-first responsive design with breakpoints at 768px and 480px
+- Rationale: Modern glassmorphic aesthetic inspired by Copilot creates depth and visual interest
+- Pros: Contemporary design, sophisticated appearance, no CSS framework overhead
+- Cons: Backdrop blur may impact performance on older devices
 
 **JavaScript Implementation**
 - Vanilla JavaScript with ES6+ features
@@ -64,14 +65,17 @@ Preferred communication style: Simple, everyday language.
 - Pros: Simple to understand, easy to modify
 - Cons: Could become difficult to manage at scale
 
-**Visual Design System**
-- Gradient backgrounds (purple to violet scheme: #667eea to #764ba2)
-- Consistent spacing and typography scale
-- Opacity-based overlays for depth
-- SVG pattern background in hero section
-- Rationale: Creates modern, visually appealing interface with minimal assets
-- Pros: Lightweight, scalable, consistent branding
-- Cons: Limited to gradient-based aesthetics
+**Visual Design System (Glassmorphism Theme - October 2025)**
+- Dark gradient base with animated radial overlays (blue, purple, cyan accents)
+- Glassmorphic panels: rgba(255, 255, 255, 0.05-0.1) with 20px backdrop blur
+- Subtle 1px borders using rgba(255, 255, 255, 0.1-0.2) for depth
+- Gradient SVG icons with blue-purple-cyan color scheme
+- Tightened letter-spacing (-0.01 to -0.03em) for modern typography
+- Rounded corners (12-30px border-radius) throughout
+- Smooth transitions (0.3-0.4s cubic-bezier) on all interactive elements
+- Rationale: Glassmorphism creates contemporary, professional look inspired by Copilot
+- Pros: Distinctive modern aesthetic, layered depth, premium feel
+- Cons: Requires modern browser support for backdrop-filter
 
 ## External Dependencies
 
